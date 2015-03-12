@@ -29,6 +29,7 @@ $clonecontainer.on('clone.cloneya', function (event, toClone) {
     // do something
 }
 ```
+
 If not using `cloneButton`, you could trigger the cloning from an external control like this:
 
 ```javascript
@@ -86,6 +87,20 @@ Triggered just after the new clone is appended to the DOM. Passes the item to be
 
 Was called *clone_after_append* in versions < 1.0.
 
+### maximum
+
+(*params: maximumCount, toClone*)
+
+Trigerred when the maximum count of clones allowed, is exceeded. Passes the maximum count and the item to be cloned. Useful to display an error message.
+
+```javascript
+$clonecontainer.on('maximum.cloneya', function (event, maximumCount, toClone) {
+    alert("You can't have more than " + maximumCount + " clones.");
+}
+```
+
+Was called *clone_limit* in versions < 1.0.
+
 ## Delete Events
 
 ### Sequence
@@ -99,3 +114,75 @@ When minimum limit is reached:
 
  1. delete
  1. minimum
+
+### delete
+
+(*params: toDelete*)
+
+The main delete event. This is triggered by the click event of the `deleteButton`. Passes the item to be deleted. CloneYa itself binds to this event to try and delete `toDelete`.
+
+```javascript
+$clonecontainer.on('delete.cloneya', function (event, toDelete) {
+    // do something
+}
+```
+
+If not using `deleteButton`, you could trigger the deletion from an external control like this:
+
+```javascript
+// $todelete is what we want to clone
+$customdeleteButton.on('click',function(){
+    $clonecontainer.triggerHandler('delete.cloneya',[$todelete]);
+});
+```
+
+Was called *clone_delete* in versions < 1.0.
+
+### before_delete
+
+(*params: toDelete, cloneCount*)
+
+Triggered just before the item is deleted. Passes the item to be deleted and the number of sibling clones.
+
+Was called *clone_before_delete* in versions < 1.0.
+
+### remove
+
+(*params: toDelete*)
+
+Triggered by CloneYa. CloneYa then binds to this event to remove the item from DOM. Passes the item to be deleted.
+
+This is done so that, one may replace this way of removal with a different one:
+
+```javascript
+$clonecontainer
+.off('remove.cloneya')
+.on('remove.cloneya', function (event, clone) {
+    clone.css('background-color', 'red');
+
+    $(clone).slideToggle('slow', function () {
+        $(clone).remove();
+    });
+
+})                   
+```
+
+### after_delete
+
+(*params: *)
+
+Triggered just after the item is deleted. Passes no variables.
+
+Was called *clone_after_delete* in versions < 1.0.
+
+### minimum
+
+(*params: minimumCount, toDelete*)
+
+Trigerred when the minimum count of clones required is reached. Passes the minimum count and the item to be deleted. Useful to display an error message.
+
+```javascript
+$clonecontainer.on('minimum.cloneya', function (event, minimumCount, toDelete) {
+    alert("You can't have less than " + minimumCount + " clones.");
+}
+```
