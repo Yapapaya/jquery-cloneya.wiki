@@ -105,6 +105,7 @@ In Versions < 1.0 was known as *defaultRender*
 ### preserveChildCount
 
 (*default: false*)
+
 Assume a cloneable parent that has a child that is cloneable as well.
  
 Assume that the parent is cloned (event B) after the child is cloned(event A).
