@@ -1,3 +1,22 @@
+Table of Contents
+=================
+
+    * [Default](#default)
+    * [Details](#details)
+      * [minimum](#minimum)
+      * [maximum](#maximum)
+      * [cloneThis](#clonethis)
+      * [valueClone](#valueclone)
+      * [dataClone](#dataclone)
+      * [deepClone](#deepclone)
+      * [cloneButton](#clonebutton)
+      * [deleteButton](#deletebutton)
+      * [clonePosition](#cloneposition)
+      * [serializeID](#serializeid)
+      * [ignore](#ignore)
+      * [defaultCount](#defaultcount)
+      * [preserveChildCount](#preservechildcount)
+
 ## Default
 
 ```javascript
