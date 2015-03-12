@@ -1,6 +1,6 @@
 ## Default Options
 
-``javascript
+```javascript
 	
 	$clonecontainer.cloneya({
             minimum		: 1,
