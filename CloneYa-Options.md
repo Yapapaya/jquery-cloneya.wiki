@@ -110,4 +110,4 @@ Assume a cloneable parent that has a child that is cloneable as well.
  
 Assume that the parent is cloned (event B) after the child is cloned(event A).
 
-This option decides whether the new parent clone will contain the number of children created before event A (preserveChildCount: true) or after event A (preserveChildCount: false).
+This option decides whether the new parent clone will contain the number of children created before event A (`preserveChildCount: true`) or after event A (`preserveChildCount: false`).
