@@ -1,4 +1,4 @@
-## Options
+## Default
 
 ```javascript
 	
@@ -18,6 +18,8 @@
             preserveChildCount  : false
         });
 ```
+
+## Details
 
 ### minimum
 
