@@ -94,7 +94,7 @@ Whether to numerically increment the ids of the inputs to maintain uniqueness
 
 A valid jQuery selector for elements that will not be copied (i.e. ignored) into the new clone.
 
-**defaultCount
+### defaultCount
 
 (*default: 0*)
 
