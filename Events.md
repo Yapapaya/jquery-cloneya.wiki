@@ -2,6 +2,9 @@
 
 All CloneYa events have a namespace of *cloneya*. So, each event can be accessed as `eventname.cloneya` 
 
+ * [Clone Events](#clone-events)
+ * [Delete Events](#delete-events)
+
 ## Clone Events
 
 ### Sequence
