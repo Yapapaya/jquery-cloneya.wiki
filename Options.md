@@ -2,8 +2,6 @@
 
 **Table of Contents**
 
-***
-
  * [Default](#default)
  * [Details](#details)
   * [minimum](#minimum)
@@ -19,6 +17,8 @@
   * [ignore](#ignore)
   * [defaultCount](#defaultcount)
   * [preserveChildCount](#preservechildcount)
+
+***
 
 ## Default
 
