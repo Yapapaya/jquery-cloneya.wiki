@@ -1,8 +1,8 @@
-CloneYa provides two public methods:
+Cloneya provides two public methods:
 
 ## getOption
 
-Gets the options for a given instance of CloneYa.
+Gets the options for a given instance of Cloneya.
 
 ```javascript
 
@@ -14,25 +14,34 @@ var config = $cloneContainer.cloneya('getOption');
 
 ## setOption
 
-Sets any option for a given instance of CloneYa.
+Sets any option for a given instance of Cloneya.
 
 ```javascript
 
 $cloneContainer.cloneya({
-    defaultCount: 2
+    maximum: 2
 });
 
 var config = $cloneContainer.cloneya('getOption');
 
-console.log(config.defaultCount); // 2
+console.log(config.maximum); // 2
 
 $cloneContainer.cloneya(
     'setOption',
-     {defaultCount: 5;}
+     {maximum: 5;}
 );
 
 var config = $cloneContainer.cloneya('getOption');
 
-console.log(config.defaultCount); // 5
+console.log(config.maximum); // 5
 ```
 
+## destroy
+
+Destroys a given instance of cloneya. Removes all events, bindings and data related to Cloneya from the element.
+
+```javascript
+$cloneContainer.cloneya();
+
+$cloneContainer.cloneya('destroy');
+```
