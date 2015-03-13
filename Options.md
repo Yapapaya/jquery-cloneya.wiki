@@ -15,7 +15,6 @@
   * [clonePosition](#cloneposition)
   * [serializeID](#serializeid)
   * [ignore](#ignore)
-  * [defaultCount](#defaultcount)
   * [preserveChildCount](#preservechildcount)
 
 ***
@@ -36,7 +35,6 @@
             clonePosition	: 'after',
             serializeID         : true,
             ignore		: 'label.error',
-            defaultCount	: false,
             preserveChildCount  : false
         });
 ```
@@ -117,14 +115,6 @@ Whether to numerically increment the ids of the inputs to maintain uniqueness
 (*default: 'label.error'*)
 
 A valid jQuery selector for elements that will not be copied (i.e. ignored) into the new clone.
-
-### defaultCount
-
-(*default: 0*)
-
-The number of clonables to display by default.
-
-In Versions < 1.0 was known as *defaultRender*
 
 ### preserveChildCount
 
