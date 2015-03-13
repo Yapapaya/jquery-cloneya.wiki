@@ -1,4 +1,8 @@
-##Table of Contents
+***
+
+**Table of Contents**
+
+***
 
  * [Default](#default)
  * [Details](#details)
