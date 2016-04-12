@@ -14,6 +14,7 @@
   * [deleteButton](#deletebutton)
   * [clonePosition](#cloneposition)
   * [serializeID](#serializeid)
+  * [serializeIndex](#serializeindex)
   * [ignore](#ignore)
   * [preserveChildCount](#preservechildcount)
 
@@ -109,6 +110,12 @@ Possible values:
 (*default: true*)
 
 Whether to numerically increment the ids of the inputs to maintain uniqueness
+
+### serializeIndex
+
+(*default: false*)
+
+Whether to numerically increment the index of the inputs names to maintain uniqueness
 
 ### ignore
 
