@@ -30,7 +30,7 @@ The main clone event. This is triggered by the click event of the `cloneButton`.
 ```javascript
 $clonecontainer.on('clone.cloneya', function (event, toClone) {
     // do something
-}
+});
 ```
 
 If not using `cloneButton`, you could trigger the cloning from an external control like this:
@@ -61,7 +61,7 @@ Triggered for each form input in the newly created clone. Passes the input itsel
 ```javascript
 $clonecontainer.on('form_input.cloneya', function (event, input, toClone, newClone) {
     // manipulate input's name attribute to manipulate index
-}
+});
 ```
 
 Was called *clone_form_input* in versions < 1.0.
@@ -99,7 +99,7 @@ Trigerred when the maximum count of clones allowed, is exceeded. Passes the maxi
 ```javascript
 $clonecontainer.on('maximum.cloneya', function (event, maximumCount, toClone) {
     alert("You can't have more than " + maximumCount + " clones.");
-}
+});
 ```
 
 Was called *clone_limit* in versions < 1.0.
@@ -127,7 +127,7 @@ The main delete event. This is triggered by the click event of the `deleteButton
 ```javascript
 $clonecontainer.on('delete.cloneya', function (event, toDelete) {
     // do something
-}
+});
 ```
 
 If not using `deleteButton`, you could trigger the deletion from an external control like this:
@@ -187,5 +187,5 @@ Trigerred when the minimum count of clones required is reached. Passes the minim
 ```javascript
 $clonecontainer.on('minimum.cloneya', function (event, minimumCount, toDelete) {
     alert("You can't have less than " + minimumCount + " clones.");
-}
+});
 ```
