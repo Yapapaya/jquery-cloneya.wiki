@@ -23,7 +23,7 @@ When maximum limit is reached:
 
 ### clone
 
-(*params: toClone*)
+(*params: event, toClone*)
 
 The main clone event. This is triggered by the click event of the `cloneButton`. Passes the item to be cloned. CloneYa itself binds to this event to try and clone `toClone`.
 
@@ -46,7 +46,7 @@ Was called *clone_clone* in versions < 1.0.
 
 ### before_clone
 
-(*params: toClone*)
+(*params: event, toClone*)
 
 Triggered just before the jQuery `clone()` function is run. Passes the item to be cloned.
 
@@ -54,7 +54,7 @@ Was called *clone_before_clone* in versions < 1.0.
 
 ### form_input
 
-(*params: input, toClone, newClone*)
+(*params: event, input, toClone, newClone*)
 
 Triggered for each form input in the newly created clone. Passes the input itself, the item to be cloned and the newly created clone. Useful for manipulating indexes of form inputs. 
 
@@ -68,7 +68,7 @@ Was called *clone_form_input* in versions < 1.0.
 
 ### after_clone
 
-(*params: toClone, newClone*)
+(*params: event, toClone, newClone*)
 
 Triggered after the jQuery `clone()` function is run and `form_input` is done. Passes the item to be cloned and the new clone created.
 
@@ -76,7 +76,7 @@ Was called *clone_after_clone* in versions < 1.0.
 
 ### before_append
 
-(*params: toClone, newClone*)
+(*params: event, toClone, newClone*)
 
 Triggered just before the new clone is appended to the DOM. Passes the item to be cloned and the new clone created.
 
@@ -84,7 +84,7 @@ Was called *clone_before_append* in versions < 1.0.
 
 ### after_append
 
-(*params: toClone, newClone*)
+(*params: event, toClone, newClone*)
 
 Triggered just after the new clone is appended to the DOM. Passes the item to be cloned and the new clone created.
 
@@ -92,7 +92,7 @@ Was called *clone_after_append* in versions < 1.0.
 
 ### maximum
 
-(*params: maximumCount, toClone*)
+(*params: event, maximumCount, toClone*)
 
 Trigerred when the maximum count of clones allowed, is exceeded. Passes the maximum count and the item to be cloned. Useful to display an error message.
 
@@ -120,7 +120,7 @@ When minimum limit is reached:
 
 ### delete
 
-(*params: toDelete*)
+(*params: event, toDelete*)
 
 The main delete event. This is triggered by the click event of the `deleteButton`. Passes the item to be deleted. CloneYa itself binds to this event to try and delete `toDelete`.
 
@@ -143,7 +143,7 @@ Was called *clone_delete* in versions < 1.0.
 
 ### before_delete
 
-(*params: toDelete, cloneCount*)
+(*params: event, toDelete, cloneCount*)
 
 Triggered just before the item is deleted. Passes the item to be deleted and the number of sibling clones.
 
@@ -151,7 +151,7 @@ Was called *clone_before_delete* in versions < 1.0.
 
 ### remove
 
-(*params: toDelete*)
+(*params: event, toDelete*)
 
 Triggered by CloneYa. CloneYa then binds to this event to remove the item from DOM. Passes the item to be deleted.
 
@@ -180,7 +180,7 @@ Was called *clone_after_delete* in versions < 1.0.
 
 ### minimum
 
-(*params: minimumCount, toDelete*)
+(*params: event, minimumCount, toDelete*)
 
 Trigerred when the minimum count of clones required is reached. Passes the minimum count and the item to be deleted. Useful to display an error message.
 
